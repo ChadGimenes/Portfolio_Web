@@ -1,0 +1,30 @@
+
+
+.ww{
+    background-color: aliceblue;
+}
+
+.yy{
+  background-color: rgb(1, 73, 11);  
+}
+
+.justify_text {
+  text-align: justify;
+}
+.card-height{
+  height: 20vh;
+}
+
+.bg{
+  background-color: darkgrey;
+}
+.bgw{
+  background-color: azure;
+}
+
+.ff{
+  font-size: 86px;
+}
+h2{
+  font-size: 70px;
+}

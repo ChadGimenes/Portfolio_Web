@@ -1,0 +1,44 @@
+.ww{
+  background-color: aliceblue;
+}
+
+.yy{
+background-color: rgb(39, 37, 37);  
+}
+
+.justify_text {
+text-align: justify;
+}
+.card-height{
+height: 20vh;
+}
+
+.bb{
+border-bottom: 1px solid rgb(241, 241, 241) ;
+}
+
+.fh2{
+  font-size: 60px;
+}
+
+.es{
+  font-size: 50px;
+}
+
+.ff {
+  font-size: 75px;
+  color: black;
+  text-shadow: 1px 1px white;
+}
+
+.pp{
+  font-size: 70px;
+  color: black;
+  text-shadow: 1px 1px white;
+}
+
+.ppp{
+  font-size: 20px;
+  color: black;
+  text-shadow: 1px 1px white;
+}

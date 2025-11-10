@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOTFLIX - Seu assistente pessoal para encontrar o filme perfeito</title>
+    <link rel="stylesheet" href=".//src/css/style.css">
+</head>
+<body>
+    <div class='bg'></div><div class='bg bg2'></div><div class='bg bg3'></div>
+    <main class="container">
+        <div class="main-content">
+
+
+            <header class="brand-header">
+                <div class="conteiner-logo">
+                  <div class="claquete">
+    <div class="top animated">
+      <div class="stripe" style="background-image: linear-gradient(135deg,#000 0 30%,transparent 30% 100%);"></div>
+      <div class="stripe" style="background-image: linear-gradient(135deg,#fff 0 30%,transparent 30% 100%);"></div>
+      <div class="stripe" style="background-image: linear-gradient(135deg,#000 0 30%,transparent 30% 100%);"></div>
+      <div class="stripe" style="background-image: linear-gradient(135deg,#fff 0 30%,transparent 30% 100%);"></div>
+    </div>
+    <div class="hinge"></div>
+    <div class="board animated"></div>
+  </div>
+
+  <h1 class="brand-title">Botflix</h1>
+                        </div>
+                       <p class="brand-subtitle">Seu assistente pessoal para encontrar o filme perfeito</p>
+                
+            </header>
+
+            <section class="search-card">
+                <div class="search-content">
+                    <div class="imput-container">
+                        <textarea rows="3" id="mood-input" placeholder="Digite como você está se sentindo ou quer assistir..." class="mood-imput"></textarea>
+                    </div>
+                    
+                        <div class="examples">
+                            <p class="exaples-title">Exemplos</p>
+                            <ul class="exaples-list">
+                                <li>Quero algo engraçado para relaxar depois do trabalho</li>
+                                <li>estou procurrando um thirller que me deixa na ponta da cadeira</li>
+                                <li>Algo romântico para assistir com a minha namorada</li>
+                            </ul>
+                        </div>
+                      
+                            <button id="search-button" class="search-button" >
+                                <span class="play-icon">▶</span>
+                             Encontrar Filmes Perfeitos
+                            </button>
+                        </div>
+                         
+
+                           
+                </div>
+            </section>
+
+            <div id="results">
+                <h2>Filmes Perfeitos para você</h2>
+                <div id="movies" class="movie"></div>
+                
+            </div>
+                <div class="movie-card"></div>
+        </div>
+    </main>
+    <script src="./src/js/index.js"></script>
+</body>
+</html>

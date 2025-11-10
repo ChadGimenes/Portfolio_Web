@@ -1,0 +1,11 @@
+.navbar{
+    background-color: rgb(25, 50, 73)!important; 
+   
+}
+.container-fluid a{
+    color: azure;
+
+}
+.nav-link active{
+    color: azure !important;
+}
